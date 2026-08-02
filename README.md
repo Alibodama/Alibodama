@@ -7,10 +7,6 @@
 - تمرکز روی ابزارهایی مثل V2Ray، Telegram Bots و Cloudflare Workers.
 - همیشه در حال فورک و بهبود پروژه‌های مفید برای دسترسی آزاد به اینترنت.
 
-### 📊 آمار GitHub من
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alibodama&theme=dracula&hide_border=true&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Alibodama&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
 ### 🛠 پروژه‌های برجسته
 - **[ConfigForge-V2Ray](https://github.com/Alibodama/ConfigForge-V2Ray)**: ابزار فورج کانفیگ برای V2Ray، برای ساخت کانفیگ‌های سفارشی و امن.
 - **[alibodama-workers-ai-tools](https://github.com/Alibodama/alibodama-workers-ai-tools)**: ابزارهای AI مبتنی بر Cloudflare Workers، برای اتوماسیون و پردازش هوشمند.
