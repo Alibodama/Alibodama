@@ -9,7 +9,6 @@
 
 ### 🛠 پروژه‌های برجسته
 - **[ConfigForge-V2Ray](https://github.com/Alibodama/ConfigForge-V2Ray)**: ابزار فورج کانفیگ برای V2Ray، برای ساخت کانفیگ‌های سفارشی و امن.
-- **[alibodama-workers-ai-tools](https://github.com/Alibodama/alibodama-workers-ai-tools)**: ابزارهای AI مبتنی بر Cloudflare Workers، برای اتوماسیون و پردازش هوشمند.
 
 ### 📫 ارتباط با من
 - 🎥 یوتیوب: [@alibodama](https://www.youtube.com/@alibodama)
