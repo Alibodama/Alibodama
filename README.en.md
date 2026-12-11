@@ -35,10 +35,6 @@ These are selected public projects. More experiments and ongoing work are availa
 ## Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js, fastapi,cloudflare,docker,sqlite,git,github&perline=8" alt="Technology stack" />
-</div>
-
-<div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
