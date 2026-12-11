@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">ALIBODAMA</title>
+  <desc id="desc">Software, serverless infrastructure and automation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1b"/>
+      <stop offset="0.55" stop-color="#101b35"/>
+      <stop offset="1" stop-color="#142849"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#52e0d0"/>
+      <stop offset="0.55" stop-color="#57a6ff"/>
+      <stop offset="1" stop-color="#9b83ff"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172846" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#0b1428" stop-opacity="0.92"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#8fb8e8" opacity="0.19"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="28" fill="url(#dots)"/>
+  <circle cx="1070" cy="62" r="220" fill="#3975bd" opacity="0.12"/>
+  <circle cx="1185" cy="320" r="240" fill="#6d5bd0" opacity="0.12"/>
+  <path d="M0 290 C230 220 350 390 620 280 S1030 155 1280 235" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.18"/>
+  <path d="M0 315 C250 235 370 410 650 300 S1050 185 1280 260" fill="none" stroke="#74c7ff" stroke-width="1" opacity="0.13"/>
+  <g transform="translate(76 88)">
+    <rect x="0" y="0" width="7" height="176" rx="3.5" fill="url(#accent)"/>
+    <text x="34" y="72" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="5">ALIBODAMA</text>
+    <rect x="36" y="94" width="395" height="4" rx="2" fill="url(#accent)"/>
+    <text x="36" y="137" fill="#c3d3eb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2">SOFTWARE  ·  SERVERLESS  ·  AUTOMATION</text>
+    <text x="36" y="176" fill="#8fa8c9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="3">BUILD  /  AUTOMATE  /  SHIP</text>
+  </g>
+  <g transform="translate(850 80)">
+    <rect x="0" y="0" width="350" height="198" rx="18" fill="url(#panel)" stroke="#6f9cc9" stroke-opacity="0.38"/>
+    <path d="M0 48 H350" stroke="#6f9cc9" stroke-opacity="0.28"/>
+    <circle cx="25" cy="24" r="5" fill="#ff6c78"/>
+    <circle cx="44" cy="24" r="5" fill="#ffc65c"/>
+    <circle cx="63" cy="24" r="5" fill="#51d6ac"/>
+    <text x="28" y="91" fill="#72e1cf" font-family="Consolas,monospace" font-size="17">const</text>
+    <text x="88" y="91" fill="#dce9ff" font-family="Consolas,monospace" font-size="17">build = () =&gt; {</text>
+    <text x="48" y="125" fill="#8bb9ff" font-family="Consolas,monospace" font-size="16">create</text>
+    <text x="116" y="125" fill="#dce9ff" font-family="Consolas,monospace" font-size="16">(usefulTools);</text>
+    <text x="48" y="159" fill="#8bb9ff" font-family="Consolas,monospace" font-size="16">ship</text>
+    <text x="95" y="159" fill="#dce9ff" font-family="Consolas,monospace" font-size="16">(ideas);</text>
+    <text x="28" y="184" fill="#72e1cf" font-family="Consolas,monospace" font-size="16">};</text>
+  </g>
+</svg>
