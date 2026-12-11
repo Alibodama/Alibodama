@@ -1,51 +1,74 @@
-# سلام! من Alibodama هستم 👋
-
+<!-- Profile README for https://github.com/Alibodama -->
 <div align="center">
-
-**توسعه‌دهنده و سازندهٔ ابزارهای نرم‌افزاری، شبکه و سرویس‌های ابری**
-
-[🇮🇷 فارسی](README.md)　|　[🇬🇧 English](README.en.md)
-
-[![YouTube](https://img.shields.io/badge/YouTube-@alibodama-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@alibodama)
-[![Telegram](https://img.shields.io/badge/Telegram-@alibodama-229ED9?logo=telegram&logoColor=white)](https://t.me/alibodama)
-[![GitHub](https://img.shields.io/badge/GitHub-Alibodama-181717?logo=github&logoColor=white)](https://github.com/Alibodama)
-
+  <img src="./assets/profile-banner.svg" alt="Alibodama — Software, Serverless and Automation" width="100%" />
+  <br />
+  <a href="./README.md">🇬🇧 English</a> · <a href="./README.fa.md">🇮🇷 فارسی</a>
+  <br /><br />
+  <strong>Software Developer · Serverless Infrastructure · Automation</strong>
+  <br /><br />
+  <a href="https://www.youtube.com/@alibodama"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://t.me/alibodama"><img src="https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://github.com/Alibodama"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
-## درباره
+## About
 
-روی پروژه‌های کاربردی و ابزارهای متن‌باز در حوزه‌های زیر کار می‌کنم:
+I build practical software focused on **serverless infrastructure, automation, networking tools, and developer utilities**. I enjoy turning ideas into useful applications with clear setup instructions and maintainable code.
 
-- برنامه‌های Flutter و ابزارهای چندسکویی
-- ربات‌ها و پنل‌های تلگرام
-- Cloudflare Workers، Pages و سرویس‌های Serverless
-- ابزارهای شبکه، مدیریت اتصال و خودکارسازی
-- پروژه‌های Python، Node.js و Rust
+My current areas of focus include:
 
-## پروژه‌های منتخب
+- **Cloudflare:** Workers, Pages, D1, KV, and edge-first applications
+- **Backend development:** Python, FastAPI, APIs, and data persistence
+- **Telegram automation:** bots, support workflows, and administration tools
+- **Developer utilities:** configuration generation, deployment workflows, and practical tooling
 
-| پروژه | توضیح |
+## Featured projects
+
+| Project | What it does |
 | --- | --- |
-| [Vodi_shiper](https://github.com/Alibodama/Vodi_shiper) | پنل وب Python/FastAPI برای مدیریت سرویس و اشتراک |
-| [vodiwalker_panel](https://github.com/Alibodama/vodiwalker_panel) | پنل وب VodiWalker |
-| [telegram-bot](https://github.com/Alibodama/telegram-bot) | پنل چندمنظوره ربات تلگرام روی Cloudflare Workers |
-| [ABP-Protocol](https://github.com/Alibodama/ABP-Protocol) | پیاده‌سازی پروتکل و ابزارهای ارتباطی با Rust |
-| [Alibodama-Cloudflare-Telegram](https://github.com/Alibodama/Alibodama-Cloudflare-Telegram) | وب‌پروکسی تلگرام روی Cloudflare |
-| [aliproxy](https://github.com/Alibodama/aliproxy) | کلاینت Tor و درگاه SOCKS5 احراز هویت‌شده با Docker |
-| [Batman-Panel-Kata](https://github.com/Alibodama/Batman-Panel-Kata) | نسخهٔ KataBump از پنل Batman |
-| [Batman-Panel-cloudflare](https://github.com/Alibodama/Batman-Panel-cloudflare) | نسخهٔ Cloudflare Workers پنل Batman |
-| [alibodama-support-bot](https://github.com/Alibodama/alibodama-support-bot) | ربات پشتیبانی روی Cloudflare Workers |
-| [Apex](https://github.com/Alibodama/Apex) | پنل Cloudflare Workers و D1 |
-| [ConfigGenerator](https://github.com/Alibodama/ConfigGenerator) | ابزار تحت وب تولید و تبدیل کانفیگ |
+| [**Alibodama-Cloudflare-Telegram**](https://github.com/Alibodama/Alibodama-Cloudflare-Telegram) | A serverless Telegram web-proxy dashboard designed for Cloudflare Workers and Pages, with QR-based and one-click connection flows. |
+| [**alibodama-support-bot**](https://github.com/Alibodama/alibodama-support-bot) | A Telegram support bot built around Cloudflare Workers, D1, and KV, with user-to-admin messaging and ticket workflows. |
+| [**Vodi_shiper**](https://github.com/Alibodama/Vodi_shiper) | A Python/FastAPI web panel for service and subscription management, with optional Telegram integration and configurable data persistence. |
 
-برخی مخزن‌ها خصوصی یا مبتنی بر پروژه‌های بالادستی هستند؛ وضعیت مالکیت و مجوز هر مخزن را در همان صفحه بررسی کنید.
+These are selected public projects. More experiments and ongoing work are available in the repositories tab.
 
-## ارتباط
+## Technologies
 
-- **YouTube:** [youtube.com/@alibodama](https://www.youtube.com/@alibodama)
-- **Telegram:** [t.me/alibodama](https://t.me/alibodama)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js, fastapi,cloudflare,docker,sqlite,git,github&perline=8" alt="Technology stack" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare D1" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+</div>
+
+## GitHub activity
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alibodama&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" alt="Alibodama's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alibodama&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=Alibodama&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alibodama&theme=github-compact&hide_border=true" alt="GitHub contribution graph" />
+</div>
+
+<sub>Statistics and activity graphics are generated from public GitHub data by external services and may occasionally be unavailable.</sub>
+
+## Connect
+
+- **YouTube:** [@alibodama](https://www.youtube.com/@alibodama)
+- **Telegram:** [@alibodama](https://t.me/alibodama)
 - **GitHub:** [github.com/Alibodama](https://github.com/Alibodama)
 
 ---
 
-ساخته‌شده با علاقه به یادگیری، ساخت ابزارهای مفید و اشتراک دانش. ❤️
+<div align="center">
+  <sub>Build useful things. Keep learning. Share what works.</sub>
+</div>
