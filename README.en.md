@@ -35,16 +35,17 @@ I enjoy turning ideas into usable projects, improving developer workflows, and s
 ## 🚀 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Alibodama/Alibodama-Cloudflare-Telegram">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=Alibodama-Cloudflare-Telegram&theme=tokyonight&hide_border=true" alt="Alibodama Cloudflare Telegram" />
-  </a>
-  <a href="https://github.com/Alibodama/alibodama-support-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=alibodama-support-bot&theme=tokyonight&hide_border=true" alt="Alibodama Support Bot" />
-  </a>
-  <a href="https://github.com/Alibodama/Vodi_shiper">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=Vodi_shiper&theme=tokyonight&hide_border=true" alt="Vodi Shiper" />
-  </a>
+
+  <a href="https://github.com/Alibodama/ABP-Protocol"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=ABP-Protocol&theme=tokyonight&hide_border=true" alt="ABP-Protocol" /></a>
+  <a href="https://github.com/Alibodama/Alibodama-Cloudflare-Telegram"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=Alibodama-Cloudflare-Telegram&theme=tokyonight&hide_border=true" alt="Alibodama-Cloudflare-Telegram" /></a>
+  <a href="https://github.com/Alibodama/alibodama-support-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=alibodama-support-bot&theme=tokyonight&hide_border=true" alt="alibodama-support-bot" /></a>
+  <a href="https://github.com/Alibodama/Vodi_shiper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=Vodi_shiper&theme=tokyonight&hide_border=true" alt="Vodi_shiper" /></a>
+  <a href="https://github.com/Alibodama/telegram-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=telegram-bot&theme=tokyonight&hide_border=true" alt="telegram-bot" /></a>
+  <a href="https://github.com/Alibodama/Batman-Panel-cloudflare"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=Batman-Panel-cloudflare&theme=tokyonight&hide_border=true" alt="Batman-Panel-cloudflare" /></a>
+
 </div>
+
+<sub>Selected repositories include independent ALIBODAMA work and clearly identified adaptations/community editions. See each repository for its original authorship and license details.</sub>
 
 ## ⚡ Tech Stack
 
