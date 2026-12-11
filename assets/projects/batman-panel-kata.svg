@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+<title id="title">BATMAN PANEL</title><desc id="desc">Node.js hosted management panel adaptation</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090f1d"/><stop offset=".58" stop-color="#152542"/><stop offset="1" stop-color="#101b30"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b7d0f2" stroke-opacity=".07"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="1280" height="340" rx="26" fill="url(#bg)"/><rect width="1280" height="340" rx="26" fill="url(#grid)"/>
+<circle cx="1080" cy="80" r="180" fill="#f59e0b" opacity=".15" filter="url(#glow)"/><circle cx="1170" cy="300" r="165" fill="#7c3aed" opacity=".14" filter="url(#glow)"/>
+<path d="M0 275C250 190 350 355 650 245S1030 130 1280 195" stroke="url(#accent)" stroke-width="2" fill="none" opacity=".38"/>
+<rect x="62" y="56" width="7" height="228" rx="3.5" fill="url(#accent)"/>
+<text x="100" y="99" fill="#8ea8ca" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">ALIBODAMA  /  KATABUMP EDITION</text>
+<text x="100" y="173" fill="#f5f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="1">BATMAN PANEL</text>
+<rect x="101" y="193" width="560" height="4" rx="2" fill="url(#accent)"/>
+<text x="100" y="239" fill="#c0d0e7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Node.js hosted management panel adaptation</text>
+<text x="100" y="284" fill="#8fa9ca" font-family="Consolas,monospace" font-size="17" letter-spacing="2">NODE.JS  •  EXPRESS  •  KATABUMP</text>
+<g transform="translate(980 125)" fill="none" stroke="url(#accent)" stroke-width="5" opacity=".88">
+<rect x="0" y="0" width="170" height="115" rx="22"/><path d="M35 42h100M35 66h64M35 90h82" stroke-linecap="round"/><circle cx="142" cy="90" r="8" fill="#f59e0b" stroke="none"/>
+</g>
+<text x="1167" y="296" fill="#7e96b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" text-anchor="end" letter-spacing="3">BUILD  •  LEARN  •  SHIP</text>
+</svg>
