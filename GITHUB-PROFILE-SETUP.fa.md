@@ -126,3 +126,50 @@ Topics:
 - تنظیم Custom Social Preview تصویر هر مخزن از تب Settings.
 
 متن دقیق Bio، Description و Topics بالا آمادهٔ کپی است. کارت‌های شش پروژه نیز در README پروفایل نمایش داده می‌شوند، اما جایگزین Pinned رسمی GitHub نیستند.
+
+
+## توضیحات و Topics پیشنهادی مخزن‌های خصوصی
+
+این موارد برای نظم داخلی حساب آماده شده‌اند و عمداً در ویترین عمومی نمایش داده نمی‌شوند.
+
+### ConfigForge-V2Ray
+Description:
+`Python automation tool for collecting, parsing and organizing V2Ray proxy configurations and publishing updates to GitHub.`
+
+Topics:
+`python, v2ray, xray, vless, vmess, shadowsocks, proxy-configurations, automation, github-api`
+
+### aliproxy
+Description:
+`Modular proxy infrastructure project with Docker and Railway deployment paths, SOCKS5 support and optional Tor routing.`
+
+Topics:
+`proxy, networking, socks5, tor, docker, railway, shell, automation`
+
+### Ali-VPN-All-server
+Description:
+`Python-based VPN and SOCKS5 gateway management service with users, nodes, devices, plans, diagnostics and persistent storage.`
+
+Topics:
+`python, vpn-management, socks5, proxy, railway, fastapi, sqlite, gateway`
+
+### alibodama-Panel
+Description:
+`Lightweight Node.js network and configuration management panel designed for simple deployment on Katabump-compatible hosting.`
+
+Topics:
+`nodejs, network-panel, configuration-management, katabump, javascript, lightweight`
+
+### ALIBODAMA-SUPER-APP
+Description:
+`Flutter multi-platform technology super app for Persian-first learning, project discovery and ALIBODAMA GitHub integration.`
+
+Topics:
+`flutter, dart, android, web, linux, windows, technology-education, github, multi-platform`
+
+### telegram-support-bot-pages
+Description:
+`Private Cloudflare Pages Functions companion with a Telegram webhook route and public API placeholder.`
+
+Topics:
+`cloudflare-pages, cloudflare-workers, pages-functions, telegram, webhook, serverless`
