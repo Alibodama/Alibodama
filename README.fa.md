@@ -1,70 +1,108 @@
-<!-- نمایهٔ GitHub حساب Alibodama -->
+<!-- نمایهٔ انیمیشنی GitHub برای @Alibodama -->
 <div dir="rtl" align="center">
-  <img src="./assets/profile-banner.svg" alt="Alibodama — نرم‌افزار، سرورلس و خودکارسازی" width="100%" />
-  <br />
-  <a href="./README.md">🇬🇧 English</a> · <a href="./README.fa.md">🇮🇷 فارسی</a>
-  <br /><br />
-  <strong>توسعه‌دهندهٔ نرم‌افزار · زیرساخت Serverless · خودکارسازی</strong>
-  <br /><br />
-  <a href="https://www.youtube.com/@alibodama"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://t.me/alibodama"><img src="https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://github.com/Alibodama"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<img src="./assets/profile-banner.svg" width="100%" alt="ALIBODAMA — نرم‌افزار • سرورلس • خودکارسازی" />
+
+<br/>
+
+<a href="./README.md">🇬🇧 English</a> · <a href="./README.fa.md">🇮🇷 فارسی</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=750&color=58A6FF&center=true&vCenter=true&width=850&lines=Building+useful+software;Cloudflare+%7C+Python+%7C+Automation;Turning+ideas+into+tools;Always+learning.+Always+shipping." alt="معرفی متحرک" />
+
+<br/>
+
+<a href="https://github.com/Alibodama"><img src="https://komarev.com/ghpvc/?username=Alibodama&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="بازدید پروفایل" /></a>
+<a href="https://www.youtube.com/@alibodama"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="یوتیوب" /></a>
+<a href="https://t.me/alibodama"><img src="https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="تلگرام" /></a>
+
 </div>
 
-## دربارهٔ من
+---
 
-من روی ساخت ابزارها و نرم‌افزارهای کاربردی در زمینهٔ **زیرساخت سرورلس، خودکارسازی، ابزارهای شبکه و ابزارهای توسعه‌دهندگان** کار می‌کنم. برایم مهم است ایده‌ها به محصولاتی قابل استفاده با راه‌اندازی روشن و کد قابل نگهداری تبدیل شوند.
+## 👨‍💻 دربارهٔ من
 
-زمینه‌های اصلی فعالیت من:
+من **Alibodama** هستم؛ توسعه‌دهنده‌ای علاقه‌مند به ساخت ابزارهای کاربردی در زمینهٔ **زیرساخت سرورلس، خودکارسازی، شبکه و نرم‌افزارهای Backend**.
 
-- **Cloudflare:** فناوری‌های Workers، Pages، D1، KV و برنامه‌های Edge
-- **توسعهٔ Backend:** زبان Python، فریم‌ورک FastAPI، API و ذخیره‌سازی داده
-- **خودکارسازی تلگرام:** ربات‌ها، سیستم پشتیبانی و ابزارهای مدیریت
-- **ابزارهای توسعه:** تولید کانفیگ، فرایندهای Deploy و ابزارهای کاربردی
+از تبدیل ایده‌ها به پروژه‌های قابل استفاده، بهبود روند توسعه و به‌اشتراک‌گذاری آموخته‌ها لذت می‌برم.
 
-## پروژه‌های منتخب
+- ☁️ توسعه با **Cloudflare Workers، Pages، D1 و KV**
+- 🐍 ساخت ابزارهای Backend با **Python و FastAPI**
+- 🤖 طراحی **ربات تلگرام، سیستم پشتیبانی و پنل‌های مدیریتی**
+- 🧰 کار روی خودکارسازی، ابزارهای تولید کانفیگ و فرایندهای انتشار
 
-| پروژه | توضیح |
-| --- | --- |
-| [**Alibodama-Cloudflare-Telegram**](https://github.com/Alibodama/Alibodama-Cloudflare-Telegram) | داشبورد وب‌پروکسی تلگرام با معماری Serverless برای Cloudflare Workers و Pages، همراه با QR و اتصال یک‌کلیکی. |
-| [**alibodama-support-bot**](https://github.com/Alibodama/alibodama-support-bot) | ربات پشتیبانی تلگرام مبتنی بر Cloudflare Workers، D1 و KV با امکان ارتباط کاربر و مدیر و مدیریت تیکت‌ها. |
-| [**Vodi_shiper**](https://github.com/Alibodama/Vodi_shiper) | پنل وب Python/FastAPI برای مدیریت سرویس و اشتراک، با امکان اتصال اختیاری ربات تلگرام و تنظیم روش ذخیره‌سازی داده. |
-
-این‌ها پروژه‌های عمومی منتخب هستند. سایر آزمایش‌ها و فعالیت‌های در حال توسعه را می‌توانی در زبانهٔ Repositories ببینی.
-
-## فناوری‌ها
+## 🚀 پروژه‌های منتخب
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare D1" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <a href="https://github.com/Alibodama/Alibodama-Cloudflare-Telegram">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=Alibodama-Cloudflare-Telegram&theme=tokyonight&hide_border=true" alt="Alibodama Cloudflare Telegram" />
+  </a>
+  <a href="https://github.com/Alibodama/alibodama-support-bot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=alibodama-support-bot&theme=tokyonight&hide_border=true" alt="Alibodama Support Bot" />
+  </a>
+  <a href="https://github.com/Alibodama/Vodi_shiper">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alibodama&repo=Vodi_shiper&theme=tokyonight&hide_border=true" alt="Vodi Shiper" />
+  </a>
 </div>
 
-## آمار و فعالیت GitHub
+## ⚡ فناوری‌ها
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Alibodama&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark" alt="آمار GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alibodama&layout=compact&hide_border=true&theme=github_dark" alt="زبان‌های پرکاربرد" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=Alibodama&theme=github-dark-blue&hide_border=true" alt="تداوم مشارکت در GitHub" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alibodama&theme=github-compact&hide_border=true" alt="نمودار فعالیت GitHub" />
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
 </div>
 
-<sub>آمار و نمودارها از داده‌های عمومی GitHub توسط سرویس‌های خارجی تولید می‌شوند و ممکن است گاهی در دسترس نباشند.</sub>
+## 📊 آمار GitHub
 
-## ارتباط با من
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Alibodama&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="آمار GitHub" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alibodama&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="زبان‌های پرکاربرد" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Alibodama&theme=tokyonight&hide_border=true&mode=weekly" alt="روند مشارکت در GitHub" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alibodama&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="نمودار فعالیت" />
+</div>
 
-- **یوتیوب:** [@alibodama](https://www.youtube.com/@alibodama)
-- **تلگرام:** [@alibodama](https://t.me/alibodama)
-- **گیت‌هاب:** [github.com/Alibodama](https://github.com/Alibodama)
+## 🏆 افتخارات GitHub
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Alibodama&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="100%" alt="نشان‌های GitHub" />
+</div>
+
+## 🐍 انیمیشن مشارکت‌ها
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alibodama/Alibodama/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alibodama/Alibodama/output/github-contribution-grid-snake.svg" />
+    <img alt="انیمیشن مشارکت‌های GitHub" src="https://raw.githubusercontent.com/Alibodama/Alibodama/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<sub>انیمیشن مشارکت‌ها به‌صورت خودکار توسط GitHub Actions تولید می‌شود. پس از اجرای موفق Workflow، اولین تصویر ظاهر خواهد شد.</sub>
+
+## 🌐 راه‌های ارتباط
+
+<div align="center">
+  <a href="https://github.com/Alibodama"><img src="https://img.shields.io/badge/GitHub-@Alibodama-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.youtube.com/@alibodama"><img src="https://img.shields.io/badge/YouTube-@alibodama-FF0033?style=for-the-badge&logo=youtube" alt="YouTube" /></a>
+  <a href="https://t.me/alibodama"><img src="https://img.shields.io/badge/Telegram-@alibodama-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram" /></a>
+</div>
 
 ---
 
 <div align="center">
-  <sub>چیزهای مفید بساز؛ یادگیری را ادامه بده؛ تجربه‌هایت را به اشتراک بگذار.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:2388FF,100:00C9A7&height=110&section=footer" width="100%" alt="پاورقی گرادیانی متحرک" />
+  <strong>✨ بساز • یاد بگیر • خودکار کن • به اشتراک بگذار ✨</strong>
 </div>
+
+<sub>برخی کارت‌ها و انیمیشن‌ها از سرویس‌های خارجی بارگذاری می‌شوند و ممکن است گاهی موقتاً در دسترس نباشند یا محدودیت درخواست داشته باشند. نمایش مشارکت‌های خصوصی نیز به تنظیمات حریم خصوصی GitHub وابسته است.</sub>
