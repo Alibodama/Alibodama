@@ -1,50 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-  <title id="title">ALIBODAMA</title>
-  <desc id="desc">Software, serverless infrastructure and automation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+  <title id="title">ALIBODAMA — Build beyond the ordinary</title>
+  <desc id="desc">A modern developer profile banner with a luminous gradient, network nodes and terminal interface.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080d1b"/>
-      <stop offset="0.55" stop-color="#101b35"/>
-      <stop offset="1" stop-color="#142849"/>
+      <stop offset="0" stop-color="#070B18"/>
+      <stop offset=".48" stop-color="#111B36"/>
+      <stop offset="1" stop-color="#21133B"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#52e0d0"/>
-      <stop offset="0.55" stop-color="#57a6ff"/>
-      <stop offset="1" stop-color="#9b83ff"/>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54E6D2"/>
+      <stop offset=".48" stop-color="#5EA7FF"/>
+      <stop offset="1" stop-color="#B18CFF"/>
     </linearGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#172846" stop-opacity="0.96"/>
-      <stop offset="1" stop-color="#0b1428" stop-opacity="0.92"/>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A2A4B" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#0B1226" stop-opacity=".96"/>
     </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.2" fill="#8fb8e8" opacity="0.19"/>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#6F7DFF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#6F7DFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9BB7E8" stroke-opacity=".075" stroke-width="1"/>
     </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
   </defs>
-  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
-  <rect width="1280" height="360" rx="28" fill="url(#dots)"/>
-  <circle cx="1070" cy="62" r="220" fill="#3975bd" opacity="0.12"/>
-  <circle cx="1185" cy="320" r="240" fill="#6d5bd0" opacity="0.12"/>
-  <path d="M0 290 C230 220 350 390 620 280 S1030 155 1280 235" fill="none" stroke="url(#accent)" stroke-width="2" opacity="0.18"/>
-  <path d="M0 315 C250 235 370 410 650 300 S1050 185 1280 260" fill="none" stroke="#74c7ff" stroke-width="1" opacity="0.13"/>
-  <g transform="translate(76 88)">
-    <rect x="0" y="0" width="7" height="176" rx="3.5" fill="url(#accent)"/>
-    <text x="34" y="72" fill="#f4f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="5">ALIBODAMA</text>
-    <rect x="36" y="94" width="395" height="4" rx="2" fill="url(#accent)"/>
-    <text x="36" y="137" fill="#c3d3eb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2">SOFTWARE  ·  SERVERLESS  ·  AUTOMATION</text>
-    <text x="36" y="176" fill="#8fa8c9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="3">BUILD  /  AUTOMATE  /  SHIP</text>
+
+  <rect width="1280" height="390" rx="30" fill="url(#bg)"/>
+  <rect width="1280" height="390" rx="30" fill="url(#grid)"/>
+  <circle cx="1065" cy="95" r="270" fill="url(#glow)" filter="url(#soft)"/>
+  <circle cx="1180" cy="330" r="220" fill="#4B6DCE" opacity=".09"/>
+  <path d="M0 315 C240 250 380 385 610 300 S1010 190 1280 250" fill="none" stroke="url(#beam)" stroke-opacity=".32" stroke-width="2"/>
+  <path d="M0 342 C250 265 390 410 640 325 S1030 220 1280 278" fill="none" stroke="#72CFFF" stroke-opacity=".15" stroke-width="1.5"/>
+
+  <g opacity=".55" fill="none" stroke="url(#beam)" stroke-width="1.5">
+    <path d="M930 48L1030 95L1130 48L1210 112L1155 206L1020 220L930 145Z"/>
+    <path d="M1030 95L1020 220M1130 48L1155 206M1210 112L1155 206"/>
   </g>
-  <g transform="translate(850 80)">
-    <rect x="0" y="0" width="350" height="198" rx="18" fill="url(#panel)" stroke="#6f9cc9" stroke-opacity="0.38"/>
-    <path d="M0 48 H350" stroke="#6f9cc9" stroke-opacity="0.28"/>
-    <circle cx="25" cy="24" r="5" fill="#ff6c78"/>
-    <circle cx="44" cy="24" r="5" fill="#ffc65c"/>
-    <circle cx="63" cy="24" r="5" fill="#51d6ac"/>
-    <text x="28" y="91" fill="#72e1cf" font-family="Consolas,monospace" font-size="17">const</text>
-    <text x="88" y="91" fill="#dce9ff" font-family="Consolas,monospace" font-size="17">build = () =&gt; {</text>
-    <text x="48" y="125" fill="#8bb9ff" font-family="Consolas,monospace" font-size="16">create</text>
-    <text x="116" y="125" fill="#dce9ff" font-family="Consolas,monospace" font-size="16">(usefulTools);</text>
-    <text x="48" y="159" fill="#8bb9ff" font-family="Consolas,monospace" font-size="16">ship</text>
-    <text x="95" y="159" fill="#dce9ff" font-family="Consolas,monospace" font-size="16">(ideas);</text>
-    <text x="28" y="184" fill="#72e1cf" font-family="Consolas,monospace" font-size="16">};</text>
+  <g fill="#B5E9FF">
+    <circle cx="930" cy="48" r="4"/><circle cx="1030" cy="95" r="5"/>
+    <circle cx="1130" cy="48" r="4"/><circle cx="1210" cy="112" r="5"/>
+    <circle cx="1155" cy="206" r="4"/><circle cx="1020" cy="220" r="4"/>
+    <circle cx="930" cy="145" r="3"/>
   </g>
+
+  <g transform="translate(78 82)">
+    <rect x="0" y="0" width="7" height="205" rx="3.5" fill="url(#beam)"/>
+    <text x="34" y="80" fill="#F7FAFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="850" letter-spacing="5">ALIBODAMA</text>
+    <rect x="36" y="103" width="420" height="4" rx="2" fill="url(#beam)"/>
+    <text x="36" y="150" fill="#D1DDF3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="650" letter-spacing="2">SOFTWARE  /  SERVERLESS  /  AUTOMATION</text>
+    <text x="36" y="194" fill="#91A9CC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="3">IDEAS INTO TOOLS · BUILT TO BE USEFUL</text>
+  </g>
+
+  <g transform="translate(824 88)">
+    <rect x="0" y="0" width="370" height="210" rx="20" fill="url(#glass)" stroke="#82B5FF" stroke-opacity=".34"/>
+    <path d="M0 50H370" stroke="#82B5FF" stroke-opacity=".24"/>
+    <circle cx="26" cy="25" r="5.5" fill="#FF7187"/>
+    <circle cx="46" cy="25" r="5.5" fill="#FFD166"/>
+    <circle cx="66" cy="25" r="5.5" fill="#5EE0B5"/>
+    <text x="27" y="91" fill="#75E6D1" font-family="Consolas,monospace" font-size="18">const</text>
+    <text x="91" y="91" fill="#F0F5FF" font-family="Consolas,monospace" font-size="18">alibodama = {</text>
+    <text x="48" y="127" fill="#8DBBFF" font-family="Consolas,monospace" font-size="17">build:</text>
+    <text x="115" y="127" fill="#DCE8FF" font-family="Consolas,monospace" font-size="17">'useful tools',</text>
+    <text x="48" y="160" fill="#8DBBFF" font-family="Consolas,monospace" font-size="17">focus:</text>
+    <text x="115" y="160" fill="#DCE8FF" font-family="Consolas,monospace" font-size="17">'keep improving'</text>
+    <text x="27" y="191" fill="#75E6D1" font-family="Consolas,monospace" font-size="18">};</text>
+  </g>
+  <text x="80" y="355" fill="#7592BA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="3">BUILD  •  LEARN  •  SHIP  •  REPEAT</text>
 </svg>
